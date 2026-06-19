@@ -1,0 +1,8 @@
+# Ignore large/generated files
+*.pkl
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+data/European_Bank.csv

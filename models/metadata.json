@@ -1,0 +1,105 @@
+{
+  "best_model": "Gradient Boosting",
+  "features": [
+    "CreditScore",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "HasCrCard",
+    "IsActiveMember",
+    "EstimatedSalary",
+    "Geography_France",
+    "Geography_Germany",
+    "Geography_Spain",
+    "Gender_Female",
+    "Gender_Male",
+    "Balance_Salary_Ratio",
+    "Products_Per_Year",
+    "Engagement_Score",
+    "Age_Tenure_Interact",
+    "Has_Zero_Balance",
+    "CreditScore_Age_Ratio",
+    "Wealth_Score",
+    "Product_Activity"
+  ],
+  "threshold": 0.35,
+  "dataset": "European_Bank.csv",
+  "local_path": "C:\\Users\\arjun\\OneDrive\\Desktop\\churn_project\\data\\European_Bank.csv",
+  "n_train": 8000,
+  "n_test": 2000,
+  "churn_rate": 0.2037,
+  "risk_tiers": {
+    "Low": "0\u201320%",
+    "Medium": "20\u201340%",
+    "High": "40\u201360%",
+    "Critical": "60\u2013100%"
+  },
+  "all_metrics": {
+    "Logistic Regression": {
+      "Accuracy": 0.5455,
+      "Precision": 0.2953,
+      "Recall": 0.8894,
+      "F1-Score": 0.4434,
+      "ROC-AUC": 0.7784
+    },
+    "Decision Tree": {
+      "Accuracy": 0.646,
+      "Precision": 0.3431,
+      "Recall": 0.8084,
+      "F1-Score": 0.4817,
+      "ROC-AUC": 0.7987
+    },
+    "Random Forest": {
+      "Accuracy": 0.798,
+      "Precision": 0.5025,
+      "Recall": 0.7297,
+      "F1-Score": 0.5952,
+      "ROC-AUC": 0.8598
+    },
+    "Gradient Boosting": {
+      "Accuracy": 0.854,
+      "Precision": 0.6517,
+      "Recall": 0.6069,
+      "F1-Score": 0.6285,
+      "ROC-AUC": 0.8639
+    },
+    "XGBoost": {
+      "Accuracy": 0.789,
+      "Precision": 0.4879,
+      "Recall": 0.7445,
+      "F1-Score": 0.5895,
+      "ROC-AUC": 0.8515
+    }
+  },
+  "best_metrics": {
+    "Accuracy": 0.854,
+    "Precision": 0.6517,
+    "Recall": 0.6069,
+    "F1-Score": 0.6285,
+    "ROC-AUC": 0.8639
+  },
+  "feature_importance": {
+    "CreditScore": 0.03973493383318538,
+    "Age": 0.2789684939718724,
+    "Tenure": 0.003785551712187965,
+    "Balance": 0.07073242383230609,
+    "NumOfProducts": 0.17350008311655163,
+    "HasCrCard": 0.002497882515810144,
+    "IsActiveMember": 0.026787568254368194,
+    "EstimatedSalary": 0.04238556095065504,
+    "Geography_France": 0.003862641482567043,
+    "Geography_Germany": 0.04438827597080403,
+    "Geography_Spain": 0.0034027400282829684,
+    "Gender_Female": 0.006600682755032345,
+    "Gender_Male": 0.006465898955872142,
+    "Balance_Salary_Ratio": 0.05272842701553116,
+    "Products_Per_Year": 0.014469281789152362,
+    "Engagement_Score": 0.05273428383469555,
+    "Age_Tenure_Interact": 0.029533981024597374,
+    "Has_Zero_Balance": 0.001703426050098697,
+    "CreditScore_Age_Ratio": 0.054080286614019014,
+    "Wealth_Score": 0.056351625030031154,
+    "Product_Activity": 0.03528595126237926
+  }
+}
